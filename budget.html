@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css"/>
+  <title>Budget</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+        <h1>Budget</h1>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li class="dropdown">
+            <a href="#">Other</a>
+                <div class="dropdown-content">
+                <a href="network.html">Network</a>
+                </div>
+            </li>
+        </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="center_vertical_container">
+            <h1>Income</h1>
+            <table class="income_table">
+                <tbody id="income_table">
+                    <tr><th>Name</th><th>Pay</th><th>Hours</th><th>Gross</th><th>Net</th><th>Gross Monthly</th><th>Net Monthly</th><th>Paycheck</th></tr>
+                </tbody>
+            </table>
+        </div>
+        <br>
+        <div class="center_horizontal_container">
+            <div class="center_vertical_container">
+                <h1>Expenses</h1>
+                <table class="expenses_table">
+                    <tbody id="expenses_table">
+                        <tr><th>Name</th><th>Amount</th><th>Category</th><th>Frequency</th><th>Due Date</th></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="center_vertical_container">
+                <h1>Debt</h1>
+                <table class="debt_table">
+                    <tbody id="debt_table">
+                        <tr><th>Name</th><th>Monthly Payment</th><th>Ratio</th><th>Current Balance</th><th>Interest</th><th>Credit Limit</th><th>Open</th><th>Due Date</th></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <p id="paycheck1"></p>
+        <p id="paycheck2"></p>
+    </main>
+</body>
+<script type="module" src="main.js"></script>
+<script type="module" src="budget.js"></script>
+<footer>Copyright © Comet Productions 2025</footer>
+</html>

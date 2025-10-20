@@ -1,6 +1,6 @@
 import { injectdebt, injectExpenses, injectIncome } from './budget.js'
 import { injectNetworkInformation } from './network.js'
-const path = `/family`
+const path = `/Family`
 window.addEventListener('load', function() {
   if (window.location.pathname === `${path}/index.html`) {
     console.log('Index page has loaded!');
@@ -14,4 +14,5 @@ window.addEventListener('load', function() {
     console.log('Network page has loaded!');
   }
 });
+
 
